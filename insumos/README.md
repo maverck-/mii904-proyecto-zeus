@@ -27,3 +27,10 @@ SHA-256 del avance del 23: `306b8348e7769bc471d31454421354e945fef9c732e6fe67c443
 ## Evidencia externa complementaria de logística y valor
 
 La [revisión focalizada](evidencia_logistica_y_valor.md) incorpora fuentes académicas, corporativas y técnicas públicas, a solicitud expresa del usuario. Conserva método/alcance de consulta, referencias y límites de transferencia. No modifica fuentes docentes ni publica asesorías o conversaciones privadas. El [modelo de retorno](../registros/modelo_retorno_logistico.md) contiene fórmulas y sensibilidad ilustrativa; no es un forecast aprobado de ZEUS.
+
+## Segunda etapa
+
+- [Enunciado ZEUS, segunda etapa](enunciado-zeus-etapa2.pdf): PDF oficial entregado por el profesor el 1 de diciembre, 8 páginas (la última solo tiene cabecera y pie). SHA-256: `6054962026e3b44bc6ba3de57cfb47b66fca3b26c3066234a1cab724b88cd6b0`.
+- [Pauta consolidada](pauta_etapa2.md): tablas, rúbrica y requisitos del PDF, más las aclaraciones orales de las clases 7 y 8 sobre fecha y formato de la presentación.
+- [Datos estructurados](datos_etapa2.json): cifras del escenario M6 para revisar los cálculos.
+- [Presentaciones 07 a 10](presentaciones/README.md): material docente sin modificación, con páginas y hashes.

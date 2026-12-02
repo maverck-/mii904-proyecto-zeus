@@ -34,3 +34,7 @@ Máximo 35 minutos; distribución recomendada 25 de exposición y 10 de pregunta
 En [clase 4, parte 2](../transcripciones/clase-04_parte-2.md), 2:38:34 a 2:38:53, el profesor recuerda la evaluación de la tarea 1 y pide hacer llegar la presentación al momento de exponer. Esa aclaración no especifica extensión de archivo, plataforma ni hora límite.
 
 El material disponible no establece un informe escrito adicional. El soporte Typst puede usarse si se acuerda producir uno.
+
+## Alcance respecto de la segunda etapa
+
+La página 2 del enunciado anticipa control y gobierno ante problemas de ejecución. Las clases 7 y 8 ya permiten extraer escenario e instrucciones de etapa 2: M6, plan de recuperación de 90 días y presentación sin informe adicional el 5 de diciembre. Se confirman oralmente 25 + 10 minutos y hasta 12 láminas principales sugeridas más anexos; no se copian las ponderaciones de esta rúbrica. La [pauta consolidada](pauta_etapa2.md), a partir de capturas recibidas y clases, ya incorpora tablas y rúbrica de etapa 2. El [PDF oficial de etapa 2](enunciado-zeus-etapa2.pdf) se recibió el 1 de diciembre y coincide con ese registro; no se trasladan las ponderaciones de etapa 1.

@@ -1,0 +1,234 @@
+{
+  "fuente": {
+    "archivo": "pauta-etapa2-capturas.pptx",
+    "nombre_recibido": "Pauta 2.pptx",
+    "sha256": "fcb15f522adcd6eb10d9c71cb8bf2f09e39bceab47c546152a0baa40974fd7d4",
+    "bytes": 2067520,
+    "laminas": 10,
+    "imagenes": 12,
+    "tipo": "Capturas facilitadas por un compañero; coinciden con lectura de clase 7. No se localizó PDF original.",
+    "fecha_incorporacion": "2026-11-29"
+  },
+  "corte": {
+    "mes": 6,
+    "semanas_aproximadas_hasta_black_friday": 8,
+    "horizonte_recuperacion_dias": 90
+  },
+  "finanzas_mm_clp": {
+    "BAC": 1350,
+    "PV": 780,
+    "EV": 650,
+    "AC": 810,
+    "costo_propuesto_eventos_cache": 110
+  },
+  "eventos": {
+    "inventario_sincronizacion_min": [
+      8,
+      15
+    ],
+    "eventos_cache_semanas_trabajo": 5,
+    "trafico_esperado_multiplo": 4,
+    "umbral_degradacion_multiplo": 2.7,
+    "retraso_actualizacion_wms_semanas": 4,
+    "riesgo_cibercritico_impide_salida": true
+  },
+  "calidad_flujo": [
+    {
+      "id": "Q-01",
+      "indicador": "Disponibilidad piloto",
+      "actual": 99.1,
+      "unidad": "%",
+      "objetivo": 99.9,
+      "operador": "meta",
+      "unidad_brecha": "puntos porcentuales"
+    },
+    {
+      "id": "Q-02",
+      "indicador": "Lead Time",
+      "actual": 16,
+      "unidad": "días",
+      "objetivo": 8,
+      "operador": "<=",
+      "unidad_brecha": "días"
+    },
+    {
+      "id": "Q-03",
+      "indicador": "Defectos críticos",
+      "actual": 9,
+      "unidad": "cantidad",
+      "objetivo": 2,
+      "operador": "<=",
+      "unidad_brecha": "defectos"
+    },
+    {
+      "id": "Q-04",
+      "indicador": "Fallos de despliegue",
+      "actual": 12,
+      "unidad": "%",
+      "objetivo": 5,
+      "operador": "<",
+      "unidad_brecha": "puntos porcentuales"
+    },
+    {
+      "id": "Q-05",
+      "indicador": "Retrabajo",
+      "actual": 19,
+      "unidad": "%",
+      "objetivo": 8,
+      "operador": "<",
+      "unidad_brecha": "puntos porcentuales"
+    },
+    {
+      "id": "Q-06",
+      "indicador": "Automatización de pruebas",
+      "actual": 52,
+      "unidad": "%",
+      "objetivo": 80,
+      "operador": ">=",
+      "unidad_brecha": "puntos porcentuales"
+    }
+  ],
+  "negocio": [
+    {
+      "id": "B-01",
+      "indicador": "Cancelación por stock",
+      "antes": 7.8,
+      "actual": 5.4,
+      "unidad": "%",
+      "meta": 2,
+      "operador": "<",
+      "unidad_variacion": "puntos porcentuales"
+    },
+    {
+      "id": "B-02",
+      "indicador": "Exactitud de inventario",
+      "antes": 91,
+      "actual": 95,
+      "unidad": "%",
+      "meta": 98,
+      "operador": ">=",
+      "unidad_variacion": "puntos porcentuales"
+    },
+    {
+      "id": "B-03",
+      "indicador": "Tiempo preparación",
+      "antes": 7.2,
+      "actual": 5.1,
+      "unidad": "h",
+      "meta": 3,
+      "operador": "<",
+      "unidad_variacion": "horas"
+    },
+    {
+      "id": "B-04",
+      "indicador": "NPS digital",
+      "antes": 32,
+      "actual": 38,
+      "unidad": "puntos NPS",
+      "meta": 48,
+      "operador": "meta",
+      "unidad_variacion": "puntos NPS"
+    },
+    {
+      "id": "B-05",
+      "indicador": "Pedidos a tiempo",
+      "antes": 82,
+      "actual": 87,
+      "unidad": "%",
+      "meta": 95,
+      "operador": ">=",
+      "unidad_variacion": "puntos porcentuales"
+    }
+  ],
+  "rubrica": [
+    {
+      "criterio": "Diagnóstico integrado y decisiones críticas",
+      "peso_porcentaje": 10
+    },
+    {
+      "criterio": "Equipos, liderazgo y comunicaciones",
+      "peso_porcentaje": 15
+    },
+    {
+      "criterio": "Riesgos, ciberseguridad y cumplimiento",
+      "peso_porcentaje": 20
+    },
+    {
+      "criterio": "Calidad, métricas y desempeño",
+      "peso_porcentaje": 20
+    },
+    {
+      "criterio": "Gestión financiera y forecast",
+      "peso_porcentaje": 15
+    },
+    {
+      "criterio": "Beneficios y generación de valor",
+      "peso_porcentaje": 10
+    },
+    {
+      "criterio": "Plan integrado de recuperación y gobernanza",
+      "peso_porcentaje": 5
+    },
+    {
+      "criterio": "Defensa ejecutiva",
+      "peso_porcentaje": 5
+    }
+  ],
+  "presentacion": {
+    "duracion_maxima_min": 35,
+    "exposicion_recomendada_min": 25,
+    "defensa_recomendada_min": 10,
+    "laminas_principales_sugeridas_hasta": 12,
+    "anexos": true,
+    "sin_informe_adicional_fuente": "Clase 7, 18:24–18:50",
+    "fecha_por_clases": "2026-12-05"
+  },
+  "decisiones_plan": [
+    "Mantener",
+    "Cambiar",
+    "Detener",
+    "Acelerar",
+    "Diferir",
+    "Medir"
+  ],
+  "fuente_principal": "enunciado-zeus-etapa2.pdf",
+  "fuente_oficial": {
+    "archivo": "enunciado-zeus-etapa2.pdf",
+    "nombre_recibido": "Trabajo Grupal - Proyecto ZEUS (2da Etapa).pdf",
+    "sha256": "6054962026e3b44bc6ba3de57cfb47b66fca3b26c3066234a1cab724b88cd6b0",
+    "bytes": 220295,
+    "paginas": 8,
+    "fecha_incorporacion": "2026-12-01",
+    "procedencia": "PDF entregado por el profesor y aportado por Maverick; conservado sin modificación",
+    "ultima_pagina_solo_cabecera_pie": true,
+    "paginas_por_seccion": {
+      "portada": 1,
+      "proposito_reglas": 2,
+      "escenario_finanzas": 3,
+      "eventos": [
+        3,
+        4
+      ],
+      "calidad_flujo": [
+        4,
+        5
+      ],
+      "negocio": 5,
+      "analisis": 6,
+      "plan_90_dias": [
+        6,
+        7
+      ],
+      "presentacion_rubrica": 7
+    },
+    "contraste_tablas": {
+      "finanzas": 4,
+      "calidad_flujo": 6,
+      "negocio": 5,
+      "rubrica": 8,
+      "decisiones": 6,
+      "diferencias": 0
+    },
+    "metodo": "Extracción de tablas con pdfplumber contra datos previos; texto por página con pypdf y revisión visual de ocho páginas renderizadas."
+  }
+}

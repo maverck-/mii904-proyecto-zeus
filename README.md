@@ -1,6 +1,8 @@
 # ZEUS: trabajo grupal de Gestión de Proyectos Informáticos
 
-Repositorio de la primera etapa de ZEUS, caso M-GesPro Retail. Contiene siete documentos de trabajo en Markdown, fuentes y registros para construir y defender una propuesta común.
+Repositorio del trabajo grupal ZEUS, caso M-GesPro Retail. Contiene siete documentos de trabajo en Markdown, fuentes y registros para construir y defender una propuesta común.
+
+**Segunda etapa, presentación del 5 de diciembre:** [propuesta de recuperación de 90 días](etapa-2/README.md) y [presentación con guion y notas de defensa](presentacion/etapa-2/README.md). Son 25 minutos de exposición y 10 de defensa, con hasta 12 láminas principales más anexos y sin informe aparte. La propuesta pide hasta 1.500 MM, con campaña acotada como base y fondos autorizados por tramos. El [cierre por recursos](etapa-2/12_cierre_recuperacion.md) estima 1.416,50 con provisión, alternativa de inventario y admisión con límites; faltan ratificación del grupo, sincronizar el texto en la presentación remota y ensayar. La documentación de octubre que sigue corresponde a la primera etapa.
 
 **Estado al 23 de octubre: los siete componentes están redactados para revisión del equipo.** La propuesta recomienda B modular con enfoque híbrido, piloto de diez tiendas hasta M5 y expansión a 68 hasta M7, condicionada a evidencia y capacidad. La estimación de referencia considera 104 equipo-sprints, más veinte persona-días de campo en COST-06, frente a 120 efectivos con el sexto equipo desde sprint 5, presupuesto base 1.330 + reserva 170 = 1.500 MM CLP y primer tramo de 675 MM. Son supuestos académicos, sin aprobación empresarial ni resultados ejecutados.
 
@@ -28,11 +30,13 @@ La [revisión de cierre](registros/cierre_auditoria_2026-10-23.md) actualiza el 
 | --- | --- |
 | [trabajo/](trabajo/README.md) | Siete componentes de la pauta y estado de revisión. |
 | [registros/](registros/acuerdos_y_supuestos.md) | Supuestos/decisiones, [riesgos](registros/riesgos.md) y [revisión de integración](registros/integracion_avance_equipo.md). |
-| [insumos/](insumos/README.md) | Enunciado, pauta, avance recibido y presentaciones 03 a 06. |
-| [transcripciones/](transcripciones/README.md) | Clases 1 a 4, ocho partes con tiempos. |
+| [insumos/](insumos/README.md) | Enunciado, pauta, avance recibido y presentaciones 03 a 10. |
+| [transcripciones/](transcripciones/README.md) | Clases 1 a 4 y 6 a 8: once archivos con tiempos; omisiones personales identificadas en copias de 6 a 8. |
 | [presentacion/](presentacion/README.md) | Pauta aplicada en las 12 láminas de Figma Slides (25 minutos), guion por lámina, mapa de preguntas y cinco anexos de respaldo construidos. |
 | [documento/](documento/README.md) | Documento de respaldo en PDF con los siete componentes en versión de entrega, generado con Pandoc y Typst. |
 | [typst/](typst/README.md) | Estilo, fuentes, filtro y ejemplo para compilar el documento de respaldo. |
+| [etapa-2/](etapa-2/README.md) | Segunda etapa: propuesta de recuperación de 90 días, por tema. |
+| [presentacion/etapa-2/](presentacion/etapa-2/README.md) | Segunda etapa: presentación, guion y notas para la defensa. |
 | [PLAN.md](PLAN.md) | Orden y condiciones para cerrar. |
 
 ## Alcance de la propuesta

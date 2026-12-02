@@ -1,4 +1,12 @@
-# Plan de cierre
+# Plan de trabajo
+
+## Segunda etapa: presentación del 5 de diciembre
+
+La [propuesta de recuperación](etapa-2/README.md) y la [presentación con guion y notas de defensa](presentacion/etapa-2/README.md) están listas para revisión del grupo. Pendientes: ratificar la recomendación y el límite de 1.500 MM, contrastar costos y cancelabilidad de los 150 MM diferidos, acordar quién expone cada lámina, ensayar 25 + 10 minutos con cronómetro y confirmar hora y formato de carga.
+
+El [cierre del 2 de diciembre](etapa-2/12_cierre_recuperacion.md) ya dimensiona perfiles/jornadas/tarifas y capacidad semanal bajo supuestos. Prevé 1.416,50 con provisión dentro del máximo 1.500, y define alternativa con pool exclusivo, reserva consistente y admisión finita. Queda ratificar la propuesta, trasladar cambios al archivo visual remoto, revisar exportación y ensayar; no se requieren resultados empresariales reales para formular el ejercicio con supuestos explícitos.
+
+## Cierre de la primera etapa: registro de octubre
 
 23 de octubre de 2026. ESC-02 prioriza el avance del equipo sobre el escenario anterior e incorpora [aportes docentes](registros/aportes_clase_03.md) sin cambiar automáticamente su cobertura. B modular revisable. El horizonte empresarial M12 es distinto de la entrega académica del 24 de octubre.
 
