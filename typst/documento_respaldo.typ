@@ -5,7 +5,7 @@
   titulo: "ZEUS: B Modular, piloto y expansión con evidencia",
   subtitulo: "Documento de respaldo para el Comité Ejecutivo de M-GesPro Retail · Primera etapa",
   curso: "MII904 Gestión de Proyectos Informáticos",
-  integrantes: "Bryam González · Alejandro Malvacias · Rogelio Gonzalez · Maverick Gayoso",
+  integrantes: "Bryam González · Alejandro Malvacias · Rogelio González · Maverick Gayoso",
   fecha: "24 de octubre de 2026",
   logo: "/typst/recursos/logo-pucv-blanco.png",
 )
