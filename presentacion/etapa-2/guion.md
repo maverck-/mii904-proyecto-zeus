@@ -10,11 +10,11 @@
 >
 > Al mes 6, y a 8 semanas del Black Friday, el proyecto muestra mejoras en el negocio, gasta más de lo previsto y tiene riesgos abiertos en seguridad, inventario y carga.
 >
-> Recomendamos concentrar el trabajo en seguridad, inventario, pedidos y la integración con el WMS, y preparar una <ins>campaña acotada al volumen que logremos probar</ins>.
+> Por lo mismo recomendamos concentrar el trabajo en estas áreas, y preparar una <ins>campaña acotada al volumen que logremos probar</ins>.
 >
 > Para financiarlo pedimos <ins>hasta 1.500 millones</ins>, que se liberan por tramos según la evidencia. La inteligencia artificial y las ampliaciones no esenciales quedan para la revisión del día 90.
 >
-> Partimos por el diagnóstico.
+> Comencemos por el diagnóstico.
 
 ## Lámina 2. Diagnóstico
 
@@ -22,11 +22,11 @@
 
 > El directorio ya decidió la base: mantener ERP y WMS, sumar APIs y gestión de pedidos, y avanzar por incrementos. Nuestra tarea es recuperar la ejecución sobre esa base.
 >
-> En lo financiero, a esta fecha esperábamos completar trabajo por 780 millones. Completamos trabajo valorado en 650, y ese trabajo costó 810. O sea, llevamos <ins>160 millones de sobrecosto</ins>, vamos atrasados y cada peso gastado rinde cerca de 80 centavos de lo planificado.
+> En lo financiero, a esta fecha esperábamos completar trabajo por 780 millones. Completamos trabajo valorado en 650, y ese trabajo costó 810. O sea, llevamos <ins>160 millones de sobrecosto</ins>, vamos atrasados y de cada 100 pesos que gastamos, obtenemos trabajo por cerca de 80.
 >
 > En capacidad, la campaña espera 4 veces el tráfico habitual, y hoy la plataforma empieza a degradarse sobre <ins>2,7 veces</ins>.
 >
-> En el negocio hay avances. La cancelación por falta de stock baja de 7,8% a 5,4%, con meta bajo 2%.
+> En el negocio hay avances. La cancelación por falta de stock bajó de 7,8% a 5,4%, con meta bajo 2%.
 >
 > ¿Qué explica esto? Vemos tres causas que se refuerzan entre sí.
 >
