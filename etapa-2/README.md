@@ -4,7 +4,7 @@ Propuesta del equipo para recuperar ZEUS en 90 días, presentada el **5 de dicie
 
 ## Escenario
 
-ZEUS está en el **mes 6**, a ocho semanas de Black Friday, y el comité pide un plan de recuperación de 90 días. El directorio ya decidió la base: arquitectura modular con ERP y WMS, APIs, gestión de pedidos y capacidades incrementales. Al mes 6, **BAC 1.350, PV 780, EV 650 y AC 810 MM CLP**. Hay problemas de sincronización de inventario, carga de campaña, seguridad, atraso del WMS, gobierno, calidad y beneficios, más una solicitud de IA sin presupuesto.
+ZEUS está en el **mes 6**, a ocho semanas del Black Friday, y el comité pide un plan de recuperación de 90 días. El directorio ya decidió la base: arquitectura modular con ERP y WMS, APIs, gestión de pedidos y capacidades incrementales. Al mes 6, **BAC 1.350, PV 780, EV 650 y AC 810 MM CLP**. Hay problemas de sincronización de inventario, carga de campaña, seguridad, atraso del WMS, gobierno, calidad y beneficios, más una solicitud de IA sin presupuesto.
 
 Fuentes: [enunciado oficial](../insumos/enunciado-zeus-etapa2.pdf), [pauta consolidada](../insumos/pauta_etapa2.md) y [datos del caso](../insumos/datos_etapa2.json). Las cifras de la primera etapa (1.330 + 170, tramos 675/345/310) son antecedentes y no forman parte de la base financiera de este escenario.
 

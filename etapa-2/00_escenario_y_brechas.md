@@ -4,7 +4,7 @@
 
 ## Qué cambia respecto de nuestra primera etapa
 
-La arquitectura modular con ERP/WMS conservados ya está aprobada en el escenario. Estamos en M6, con ocho semanas para Black Friday, retrasos, hallazgos de seguridad, brecha de carga y mejoras piloto parciales. La evaluación solicita un plan de recuperación de 90 días. No se supone que nuestra planificación anterior se ejecutó ni que sus recursos/contratos fueron autorizados.
+La arquitectura modular con ERP/WMS conservados ya está aprobada en el escenario. Estamos en M6, con ocho semanas para el Black Friday, retrasos, hallazgos de seguridad, brecha de carga y mejoras piloto parciales. La evaluación solicita un plan de recuperación de 90 días. No se supone que nuestra planificación anterior se ejecutó ni que sus recursos/contratos fueron autorizados.
 
 El presupuesto impuesto es **BAC 1.350 MM CLP**, no la envolvente propuesta de 1.500. La propuesta anterior de reserva 170, tramos y calendario queda como antecedente; no acredita financiación o saldo disponible en M6.
 

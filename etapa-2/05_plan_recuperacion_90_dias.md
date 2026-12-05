@@ -1,6 +1,6 @@
 # Plan ejecutivo de recuperación de 90 días
 
-**Propuesta del equipo para revisión.** Se cuenta desde el corte empresarial M6, no desde el 29 de noviembre ni desde la entrega académica. Fuente de restricciones: [pauta](../insumos/pauta_etapa2.md). Las ocho semanas disponibles para Black Friday son aproximadamente 56 días; los 90 días incluyen estabilización posterior.
+**Propuesta del equipo para revisión.** Se cuenta desde el corte empresarial M6, no desde el 29 de noviembre ni desde la entrega académica. Fuente de restricciones: [pauta](../insumos/pauta_etapa2.md). Las ocho semanas disponibles para el Black Friday son aproximadamente 56 días; los 90 días incluyen estabilización posterior.
 
 ## Recomendación al comité
 

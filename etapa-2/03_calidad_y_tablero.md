@@ -51,7 +51,7 @@ Cada señal muestra base, actual, meta, tendencia disponible, causa, próxima ac
 - **Tecnología/calidad:** disponibilidad, defectos, fallo de despliegue, pruebas y resultado 4×.
 - **Negocio:** cancelación, exactitud, preparación, puntualidad y NPS; contrastar uso y costo de servir con Operaciones.
 
-Durante recuperación, proponer revisión operativa diaria, forecast semanal y revisión quincenal de beneficios por cohorte. Las metas de la pauta no se convierten automáticamente en compromisos para Black Friday o día 90: el plan debe explicitar qué se acepta para el corte y cómo se corrige lo pendiente.
+Durante recuperación, proponer revisión operativa diaria, forecast semanal y revisión quincenal de beneficios por cohorte. Las metas de la pauta no se convierten automáticamente en compromisos para el Black Friday o día 90: el plan debe explicitar qué se acepta para el corte y cómo se corrige lo pendiente.
 
 ## Aceptación concreta de inventario y de los flujos críticos
 
