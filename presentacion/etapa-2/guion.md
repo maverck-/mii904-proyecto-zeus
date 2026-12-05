@@ -27,7 +27,9 @@
 > En capacidad, la campaña espera 4 veces el tráfico habitual, y hoy la plataforma empieza a degradarse sobre <ins>2,7 veces</ins>.
 >
 > En el negocio hay avances. La cancelación por falta de stock bajó de 7,8% a 5,4%, con meta bajo 2%.
->
+
+*Clic: aparecen las tres causas.*
+
 > ¿Qué explica esto? Vemos tres causas que se refuerzan entre sí.
 >
 > La primera es el dato de inventario: el ERP sincroniza cada 8 a 15 minutos y la actualización del WMS viene con 4 semanas de atraso. La segunda es la calidad: la automatización de pruebas está en 52% y el retrabajo, en 19%.
