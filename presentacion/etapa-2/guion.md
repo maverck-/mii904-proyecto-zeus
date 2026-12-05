@@ -46,7 +46,7 @@
 >
 > El segundo es traer a los especialistas desde el inicio. Arquitectura y Seguridad responden decisiones acotadas <ins>en 2 días hábiles, con un suplente</ins>, y si el plazo vence, el bloqueo sube al comité. Operaciones y Logística validan cada cambio por turno y por tienda, ya que son quienes van a operar la campaña.
 >
-> El tercero es la cadencia de seguimiento. Nos coordinamos a diario, revisamos el costo a término cada semana y los beneficios cada 15 días. El comité se reúne en las puertas de decisión y ante una alerta crítica. Recibe el estado por adelantado, para que la reunión se dedique a decidir. A la PMO le sumamos, al porcentaje de avance, el trabajo aceptado, los riesgos, los bloqueos y la previsión de cierre.
+> El tercero es la cadencia de seguimiento, que ven en esta barra de los 90 días. Nos coordinamos a diario, revisamos el costo a término cada semana y los beneficios cada 15 días. El comité se reúne en las puertas de decisión y ante una alerta crítica. Recibe el estado por adelantado, para que la reunión se dedique a decidir. A la PMO le sumamos, al porcentaje de avance, el trabajo aceptado, los riesgos, los bloqueos y la previsión de cierre.
 >
 > Con los proveedores del WMS y de eventos y caché pedimos una fecha confirmada en el día 7, y los pagos se hacen contra hitos aceptados.
 >
@@ -110,7 +110,7 @@
 >
 > Gastamos 810 millones en trabajo presupuestado en 650, una eficiencia de 0,80. Con eso estimamos cuánto costaría terminar el alcance original.
 >
-> Si el trabajo restante volviera al costo presupuestado, serían <ins>1.510 millones</ins>. Si mantenemos la eficiencia actual, cerca de 1.680. Y al sumar los 110 de eventos y caché, esas cifras suben a 1.620 y 1.792.
+> Si el trabajo restante volviera al costo presupuestado, serían <ins>1.510 millones</ins>. Si mantenemos la eficiencia actual, cerca de 1.680. Y al sumar los 110 de eventos y caché, esas cifras suben a 1.620 y 1.792. En todos los escenarios, terminar el alcance original supera el máximo de 1.500.
 >
 > Para cerrar dentro de los 1.350 aprobados, el trabajo restante tendría que hacerse con una <ins>eficiencia de 1,30</ins>. Hasta ahora llevamos 0,80, así que proponemos cambiar la línea base.
 
@@ -184,7 +184,7 @@
 >
 > Entre los días 8 y 42 construimos eventos y caché. La prueba del día 14 libera el segundo tramo, y el WMS debe estar compatible cerca del día 28. Si el WMS se atrasa o falla la captura, pasamos al circuito propio de campaña.
 >
-> En el día 42 decidimos el tamaño de la campaña, y en el 49, después de la aceptación integrada, <ins>decidimos si salimos</ins>. Abrimos de forma gradual entre los días 50 y 52, congelamos cambios y llegamos al Black Friday cerca del día 56.
+> En el día 42 decidimos el tamaño de la campaña y liberamos el tercer tramo, y en el 49, después de la aceptación integrada, <ins>decidimos si salimos</ins>. Abrimos de forma gradual entre los días 50 y 52, congelamos cambios y llegamos al Black Friday cerca del día 56.
 >
 > Desde ahí estabilizamos, y en el día 90 revisamos valor, costo y el caso reformulado de inteligencia artificial.
 >
