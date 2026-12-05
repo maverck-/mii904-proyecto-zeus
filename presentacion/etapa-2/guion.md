@@ -46,7 +46,7 @@
 >
 > El segundo es traer a los especialistas desde el inicio. Arquitectura y Seguridad responden decisiones acotadas <ins>en 2 días hábiles, con un suplente</ins>, y si el plazo vence, el bloqueo sube al comité. Operaciones y Logística validan cada cambio por turno y por tienda, ya que son quienes van a operar la campaña.
 >
-> El tercero es la cadencia de seguimiento. Nos coordinamos a diario, revisamos el costo a término cada semana y los beneficios cada 15 días. El comité se reúne en las puertas de decisión y ante una alerta crítica, y recibe el estado antes, para usar la reunión en decidir. A la PMO le sumamos, al porcentaje de avance, el trabajo aceptado, los riesgos, los bloqueos y la previsión de cierre.
+> El tercero es la cadencia de seguimiento. Nos coordinamos a diario, revisamos el costo a término cada semana y los beneficios cada 15 días. El comité se reúne en las puertas de decisión y ante una alerta crítica. Recibe el estado por adelantado, para que la reunión se dedique a decidir. A la PMO le sumamos, al porcentaje de avance, el trabajo aceptado, los riesgos, los bloqueos y la previsión de cierre.
 >
 > Con los proveedores del WMS y de eventos y caché pedimos una fecha confirmada en el día 7, y los pagos se hacen contra hitos aceptados.
 >
