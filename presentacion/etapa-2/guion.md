@@ -30,7 +30,7 @@
 >
 > ¿Qué explica esto? Vemos tres causas que se refuerzan entre sí.
 >
-> La primera es el dato de inventario: el ERP sincroniza cada 8 a 15 minutos y la actualización del WMS viene con 4 semanas de atraso. La segunda es la calidad: con 52% de pruebas automatizadas, el 19% del esfuerzo se va en retrabajo.
+> La primera es el dato de inventario: el ERP sincroniza cada 8 a 15 minutos y la actualización del WMS viene con 4 semanas de atraso. La segunda es la calidad: la automatización de pruebas está en 52% y el retrabajo, en 19%.
 >
 > La tercera es la coordinación: el jefe de proyecto y el dueño de producto discuten prioridades, Arquitectura y Seguridad llegan tarde, y Operaciones siente que la solución no considera la realidad de las tiendas.
 >
@@ -116,13 +116,13 @@
 
 ## Lámina 8. Propuesta financiera
 
-**Rogelio · 1:45**
+**Rogelio · 2:00**
 
-> Para decidir cuánto financiar, estimamos los recursos por perfil, jornadas y tarifa. El trabajo protegido suma 466,5 millones, bajo el techo de 550 que fijamos para ese trabajo. Incluye seguridad, inventario, pedidos, pruebas, operación y coordinación. Los 150 de ampliaciones no esenciales quedan fuera.
+> Para decidir cuánto financiar, estimamos los recursos por perfil, jornadas y tarifa. El trabajo protegido suma 466,5 millones, bajo el techo de 550 que fijamos para ese trabajo. Incluye seguridad, inventario, pedidos, pruebas, operación y coordinación, para hasta 10 tiendas elegibles, un centro de distribución y dos familias de productos. Los 150 de ampliaciones no esenciales quedan fuera.
 >
 > Con los 810 gastados, 110 de eventos y caché y 30 de provisión, la previsión llega a <ins>1.416,5</ins>. Pedimos autorizar hasta 1.500, y los 83,5 de diferencia <ins>solo se usan si el comité los libera</ins>.
 >
-> Las tarifas y la disponibilidad de las personas son supuestos de planificación. Si cambian, volvemos a estimar.
+> Las tarifas, la disponibilidad de las personas y una mejor eficiencia son supuestos de planificación. Esperamos esa mejora porque habrá menos trabajo en paralelo, menos retrabajo y decisiones más rápidas. Si se mantiene la eficiencia histórica, la estimación sube a 1.501 millones sin contar la provisión, y eso activa una revisión inmediata.
 >
 > Los tramos autorizan hasta 260 en el día 7, 340 en el 14 y 60 en el 42. El saldo de eventos y caché se paga contra hitos aceptados; si su prueba falla, esos 90 quedan retenidos.
 >
@@ -130,7 +130,7 @@
 
 ## Lámina 9. Beneficios
 
-**Rogelio · 1:30**
+**Rogelio · 1:15**
 
 > ¿Y qué recibe la empresa por esta inversión? Los cinco indicadores de negocio mejoran y <ins>ninguno alcanza todavía su meta</ins>. La cancelación por falta de stock baja de 7,8% a 5,4%, y la preparación, de 7,2 a 5,1 horas. La exactitud de inventario, los pedidos a tiempo y el NPS también suben.
 >
@@ -146,7 +146,7 @@
 
 > Antes de llegar a las decisiones, les mostramos las alternativas que evaluamos y cuál recomendamos.
 >
-> En la campaña, la base es una campaña acotada al volumen que logremos probar: hasta 2 veces la carga habitual, con una fila de hasta 60 segundos para el exceso. La completa, a 4 veces, <ins>solo va si los días 42 y 49 lo demuestran</ins>.
+> En la campaña, la base es una campaña acotada al volumen que logremos probar: hasta 2 veces la carga habitual, con una fila de hasta 60 segundos para el exceso. Si la fila se llena, dejamos de admitir nuevas compras y registramos los rechazos y abandonos. La completa, a 4 veces, <ins>solo va si los días 42 y 49 lo demuestran</ins>.
 >
 > En inventario, recomendamos eventos y caché por 110 millones, si en el día 14 reflejan los movimientos reales en 2 minutos o menos. Si fallan, probamos un circuito propio con unidades separadas y reserva controlada, con menos cobertura. Si tampoco funciona, retiramos ese flujo.
 >
