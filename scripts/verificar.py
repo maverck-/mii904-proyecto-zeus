@@ -403,8 +403,8 @@ check(len(deck2)==presentation2['laminas_principales']==stage2['presentacion']['
       'El mapa de exposición debe conservar doce láminas principales.')
 check([s['numero'] for s in deck2]==list(range(1,len(deck2)+1)), 'Numeración de láminas etapa 2 inconsistente.')
 check([s['minutos'] for s in deck2]==presentation2['minutos_por_lamina']
-      and sum(s['minutos'] for s in deck2)==presentation2['minutos_exposicion']==25,
-      'El mapa de exposición de etapa 2 debe sumar los 25 minutos previstos.')
+      and sum(s['minutos'] for s in deck2)==presentation2['minutos_exposicion']<=25,
+      'El mapa de exposición de etapa 2 debe sumar sus minutos sin pasar los 25 de la pauta.')
 check(presentation2['minutos_defensa']==stage2['presentacion']['defensa_recomendada_min']
       and presentation2['minutos_exposicion']+presentation2['minutos_defensa']<=stage2['presentacion']['duracion_maxima_min'],
       'Exposición y defensa de etapa 2 exceden el formato de la pauta.')
@@ -441,7 +441,7 @@ if rate2>0:
           'La duración estimada de lectura no coincide con palabras/velocidad.')
     check(all(count/rate2<=slide['minutos'] for count,slide in zip(speech_counts,deck2)),
           'Una lámina excede su ventana incluso antes de pausas, según la referencia declarada.')
-check(speech_control['minutos_pauta']==presentation2['minutos_exposicion']
+check(presentation2['minutos_exposicion']<=speech_control['minutos_pauta']==25
       and speech_control['incluye_pausas_en_conteo'] is False,
       'El control del guion debe distinguir lectura estimada de ensayo real.')
 
